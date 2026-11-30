@@ -124,9 +124,9 @@ spec:
       name: slack-webhook-notification-message
       type: string
     - name: buildah-format
-      default: docker
+      default: oci
       type: string
-      description: The format for the resulting image's mediaType. Valid values are oci or docker.
+      description: The format for the resulting image's mediaType. Valid values are oci (default) or docker.
     - name: enable-cache-proxy
       default: 'false'
       description: Enable cache proxy configuration
